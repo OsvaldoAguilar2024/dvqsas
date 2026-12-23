@@ -61,7 +61,7 @@
     const node = document.createElement(href ? "a" : "span");
     node.textContent = value; if (href) node.href = href; el.append(node);
   };
-  show("#c-telefono", config.telefono, `tel:${config.telefono}`);
+  show("#c-telefono", config.telefono, `tel:+57${(config.telefono || "").replace(/\D/g, "")}`);
   show("#c-whatsapp", config.whatsapp && `+${config.whatsapp}`, `https://wa.me/${config.whatsapp}`);
   show("#c-correo", config.correo, `mailto:${config.correo}`);
   show("#c-horario", config.horario);
