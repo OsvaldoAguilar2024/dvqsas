@@ -23,3 +23,6 @@ summary { cursor: pointer; margin-bottom: 1em; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2em; }
 @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
 #wrapper, #footer { scroll-margin-top: 3em; }
+#banner .inner, #banner h2 { text-align: center; }
+#banner .logo { margin-inline: auto; }
+#banner .logo .mono { display: block; margin: 0 auto; }
