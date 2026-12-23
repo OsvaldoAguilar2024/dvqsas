@@ -26,3 +26,4 @@ summary { cursor: pointer; margin-bottom: 1em; }
 #banner .inner, #banner h2 { text-align: center; }
 #banner .logo { margin-inline: auto; }
 #banner .logo .mono { display: block; margin: 0 auto; }
+.spotlight .content ul { list-style: none; padding-left: 0; } .spotlight .content li { padding-left: 0; }
