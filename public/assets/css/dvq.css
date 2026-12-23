@@ -1,0 +1,25 @@
+@font-face { font-family: "Bodoni Moda"; src: url(../../fonts/bodoni-moda-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url(../../fonts/bodoni-moda-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url(../../fonts/bodoni-moda-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../../fonts/jost-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../../fonts/jost-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../../fonts/jost-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+:root { --logo-a: #f7f6f2; --logo-b: #c59b27; }
+h1, h2, h3 { font-family: "Bodoni Moda", serif !important; font-weight: 400 !important; }
+.error { display: block; color: #ffb4ab; font-size: .85em; text-transform: none; }
+[aria-invalid="true"] { border-color: #ffb4ab !important; }
+h4 { margin: 1em 0 .4em; color: #d9b44a; }
+summary { cursor: pointer; margin-bottom: 1em; }
+.case h3, .note h3 { margin-bottom: .4em; }
+
+#header h1 a { display: flex; align-items: center; gap: .8em; }
+#header h1 .mono { width: 40px; height: 34px; }
+#header h1 span { font: 500 .7rem "Jost"; letter-spacing: .16em; text-transform: uppercase; }
+#banner .logo .mono { width: 150px; height: 125px; }
+#banner h2 { max-width: 18em; margin-inline: auto; }
+.spotlight .image img, .features .image img { object-fit: cover; aspect-ratio: 4 / 3; height: auto; }
+.spotlight > .inner > .image { border-radius: 100%; overflow: hidden; }
+.spotlight .image img { aspect-ratio: 1; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2em; }
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+#wrapper, #footer { scroll-margin-top: 3em; }
