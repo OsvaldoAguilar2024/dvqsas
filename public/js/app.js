@@ -38,6 +38,11 @@
   panel.addEventListener("click", e => { const a = e.target.closest("[data-area]"); if (a) $("#area").value = a.dataset.area; });
   selectPractice(practicas[0].id);
 
+  /* Tarjetas con foto: abren la ficha del área */
+  const fotos = {"societario": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Minimalist_meeting_room_(Unsplash).jpg/960px-Minimalist_meeting_room_(Unsplash).jpg", "tributario": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Books_in_a_meeting_space_(Unsplash).jpg/960px-Books_in_a_meeting_space_(Unsplash).jpg", "laboral": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Chantilly_library_study_(Unsplash).jpg/960px-Chantilly_library_study_(Unsplash).jpg", "litigio": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/960px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg", "patrimonio": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Panor%C3%A1mica_de_Usaquen,_Bogot%C3%A1_D.C.jpg/960px-Panor%C3%A1mica_de_Usaquen,_Bogot%C3%A1_D.C.jpg", "publico": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Pediment_courthouse,_Rome,_Italy.jpg/960px-Pediment_courthouse,_Rome,_Italy.jpg"};
+  $("#cards").innerHTML = practicas.map(p => `<a class="card photo" href="#detalle" data-id="${p.id}"><img src="${fotos[p.id] || ""}" alt="" loading="lazy"><span><strong>${p.nombre}</strong><small>Ver alcance →</small></span></a>`).join("");
+  $("#cards").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) selectPractice(c.dataset.id); });
+
   /* Escenarios */
   $("#cases").innerHTML = escenarios.map(c => `<article class="case"><h3>${c.titulo}</h3><dl>
     <dt>Problema</dt><dd>${c.problema}</dd><dt>Estructura legal</dt><dd>${c.estructura}</dd><dt>Resultado esperado</dt><dd>${c.resultado}</dd></dl></article>`).join("");
